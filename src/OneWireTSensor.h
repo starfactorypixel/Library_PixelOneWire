@@ -47,7 +47,7 @@ class OneWireTSensor
 		};
 		static_assert(sizeof(scratchpad_t) == 9, "scratchpad_t must be 9 bytes");
 
-		static constexpr int16_t NO_VALID_TEMP = INT16_MAX;
+		static constexpr int16_t NO_VALID_TEMP = INT16_MIN;
 		static constexpr int8_t NO_VALID_TEMP8 = (int8_t)(NO_VALID_TEMP >> 8);
 
 		// Метка «датчик не перезагружался» в TH/TL. +127 / -128 °C — пороги, при которых тревога
