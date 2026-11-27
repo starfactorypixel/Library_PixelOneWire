@@ -127,7 +127,7 @@ class OneWireTSensor
 			return (_errors < ERROR_LIMIT);
 		}
 
-		// Последняя верная температура или NO_VALID_TEMP
+		// Последняя верная температура в сотых градусах или NO_VALID_TEMP
 		int16_t GetTemp() const
 		{
 			return IsValid() ? _temp : NO_VALID_TEMP;
